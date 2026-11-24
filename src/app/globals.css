@@ -44,11 +44,6 @@ body {
   outline-color: var(--color-lime);
 }
 
-.dot-grid {
-  background-image: radial-gradient(rgb(200 240 81 / 0.16) 1px, transparent 1px);
-  background-size: 24px 24px;
-}
-
 details > summary {
   list-style: none;
 }
@@ -70,7 +65,7 @@ details[open] .faq-icon {
 }
 .prose h2 {
   font-family: var(--font-display);
-  font-weight: 700;
+  font-weight: 500;
   font-size: 1.6rem;
   line-height: 1.2;
   letter-spacing: -0.02em;
@@ -137,19 +132,6 @@ details[open] .faq-icon {
   padding: 0.1em 0.35em;
 }
 
-@keyframes float {
-  0%,
-  100% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(-6px);
-  }
-}
-.float {
-  animation: float 6s ease-in-out infinite;
-}
-
 @keyframes draw {
   from {
     stroke-dashoffset: 900;
@@ -160,7 +142,7 @@ details[open] .faq-icon {
 }
 .draw {
   stroke-dasharray: 900;
-  animation: draw 2.2s cubic-bezier(0.4, 0, 0.2, 1) 0.3s both;
+  animation: draw 1.2s cubic-bezier(0.22, 1, 0.36, 1) 0.2s both;
 }
 
 @media (prefers-reduced-motion: reduce) {

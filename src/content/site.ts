@@ -21,8 +21,8 @@ export const site = {
 };
 
 export const hero = {
-  eyebrow: "Now in private beta",
-  title: "Know next quarter's revenue before it happens.",
+  eyebrow: "In private beta",
+  title: "Know next quarter's revenue before it happens",
   body: "Tallyrise connects to your billing, bank and CRM, then builds a forecast that updates itself every morning. No spreadsheets to babysit, no finance degree needed.",
   note: "Free during the beta. No card required.",
 };
@@ -85,7 +85,7 @@ export const pricing = {
       name: "Starter",
       monthly: 0,
       yearly: 0,
-      blurb: "For founders getting a first clear view.",
+      blurb: "For founders getting a first clear view",
       features: ["1 workspace", "3 integrations", "12-month forecast", "Weekly email summary"],
       cta: "Join the waitlist",
       featured: false,
@@ -94,7 +94,7 @@ export const pricing = {
       name: "Team",
       monthly: 39,
       yearly: 390,
-      blurb: "For small teams who plan together.",
+      blurb: "For small teams who plan together",
       features: ["Unlimited integrations", "24-month forecast", "Unlimited scenarios", "Alerts and shared views", "Priority support"],
       cta: "Join the waitlist",
       featured: true,
@@ -103,7 +103,7 @@ export const pricing = {
       name: "Scale",
       monthly: 99,
       yearly: 990,
-      blurb: "For finance leads running several entities.",
+      blurb: "For finance leads running several entities",
       features: ["Everything in Team", "Multiple entities and currencies", "Board-ready reports", "Single sign-on", "A named onboarding partner"],
       cta: "Talk to us",
       featured: false,
@@ -157,7 +157,7 @@ export const faq = [
 ];
 
 export const waitlist = {
-  title: "Get your first forecast this month.",
+  title: "Get your first forecast this month",
   body: "Join the waitlist and we'll send your invite as soon as a spot opens. One email, no spam.",
 };
 

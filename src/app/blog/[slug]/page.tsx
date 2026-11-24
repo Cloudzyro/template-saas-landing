@@ -33,7 +33,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
       <Link href="/blog/" className="text-sm font-medium text-forest-3 hover:underline">
         All posts
       </Link>
-      <h1 className="mt-6 font-display text-4xl font-bold leading-tight tracking-[-0.03em] text-balance sm:text-5xl">{post.title}</h1>
+      <h1 className="mt-6 font-display text-4xl font-medium leading-tight tracking-[-0.03em] text-balance sm:text-5xl">{post.title}</h1>
       <p className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-slate">
         <span className="font-medium text-ink">{post.author}</span>
         <span aria-hidden="true">/</span>
@@ -45,10 +45,10 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
       <div className="prose">
         <Body />
       </div>
-      <div className="on-dark mt-16 rounded-3xl bg-forest p-8 text-white">
-        <h2 className="font-display text-2xl font-bold">See your own forecast</h2>
+      <div className="on-dark mt-16 rounded-2xl bg-forest p-8 text-white">
+        <h2 className="font-display text-2xl font-medium">See your own forecast</h2>
         <p className="mt-2 text-white/75">Join the waitlist and get an invite to the beta.</p>
-        <Link href="/#waitlist" className="mt-6 inline-block rounded-full bg-lime px-5 py-3 text-sm font-semibold text-forest">
+        <Link href="/#waitlist" className="mt-6 inline-block rounded-lg bg-lime px-5 py-3 text-sm font-medium text-forest transition-colors duration-150 hover:bg-lime-2">
           Join the waitlist
         </Link>
       </div>

@@ -14,12 +14,12 @@ export function Header() {
         </Link>
         <nav aria-label="Main" className="hidden items-center gap-1 md:flex">
           {site.nav.map((item) => (
-            <Link key={item.href} href={item.href} className="rounded-full px-3 py-2 text-sm text-slate transition hover:bg-mint hover:text-ink">
+            <Link key={item.href} href={item.href} className="rounded-lg px-3 py-2 text-sm text-slate transition-colors duration-150 hover:bg-mint hover:text-ink">
               {item.label}
             </Link>
           ))}
         </nav>
-        <Link href={site.cta.href} className="rounded-full bg-forest px-4 py-2 text-sm font-semibold text-white transition hover:bg-forest-3">
+        <Link href={site.cta.href} className="rounded-lg bg-forest px-4 py-2 text-sm font-medium text-white transition-colors duration-150 hover:bg-forest-3">
           {site.cta.label}
         </Link>
       </div>
@@ -37,11 +37,11 @@ export function Footer() {
         </div>
         {footer.columns.map((col) => (
           <div key={col.title}>
-            <h2 className="text-sm font-semibold text-white">{col.title}</h2>
+            <h2 className="text-sm font-medium text-white">{col.title}</h2>
             <ul className="mt-4 space-y-2.5 text-sm">
               {col.links.map((l) => (
                 <li key={l.label}>
-                  <a href={l.href} className="transition hover:text-lime">
+                  <a href={l.href} className="transition-colors duration-150 hover:text-lime">
                     {l.label}
                   </a>
                 </li>

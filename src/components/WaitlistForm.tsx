@@ -34,7 +34,7 @@ export function WaitlistForm({ email, dark = false, source }: { email: string; d
 
   return (
     <div>
-      <form onSubmit={onSubmit} className={`flex w-full max-w-md flex-col gap-2 rounded-2xl p-1.5 sm:flex-row sm:rounded-full ${dark ? "bg-white/10 ring-1 ring-white/15" : "bg-white ring-1 ring-line shadow-sm"}`}>
+      <form onSubmit={onSubmit} className={`flex w-full max-w-md flex-col gap-2 rounded-xl p-1.5 sm:flex-row ${dark ? "bg-white/10 ring-1 ring-white/15" : "bg-white ring-1 ring-line shadow-sm"}`}>
         <input type="hidden" name="source" value={source} />
         <label htmlFor={id} className="sr-only">
           Work email
@@ -46,12 +46,12 @@ export function WaitlistForm({ email, dark = false, source }: { email: string; d
           required
           autoComplete="email"
           placeholder="you@company.com"
-          className={`min-w-0 flex-1 rounded-full bg-transparent px-4 py-3 text-base outline-none ${dark ? "text-white placeholder:text-white/50" : "text-ink placeholder:text-slate/60"}`}
+          className={`min-w-0 flex-1 rounded-lg bg-transparent px-4 py-3 text-base outline-none ${dark ? "text-white placeholder:text-white/50" : "text-ink placeholder:text-slate/60"}`}
         />
         <button
           type="submit"
           disabled={status === "sending"}
-          className="rounded-full bg-lime px-5 py-3 text-sm font-semibold text-forest transition hover:bg-lime-2 disabled:opacity-60"
+          className="rounded-lg bg-lime px-5 py-3 text-sm font-medium text-forest transition-[background-color,transform] duration-150 hover:bg-lime-2 active:scale-[0.98] disabled:opacity-60"
         >
           {status === "sending" ? "Joining..." : "Join the waitlist"}
         </button>
