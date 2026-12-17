@@ -28,7 +28,7 @@ export const hero = {
 };
 
 // Fictional customers. Replace with your own logos (SVG in /public) when you have them.
-export const logos = ["Harbor & Pine", "Quarrystone", "Mossgate", "Brightwick", "Oriel Labs", "Fennick"];
+export const logos = ["Calder Joinery", "Quarrystone", "Mossgate", "Brightwick", "Oriel Labs", "Fennick & Daughters"];
 
 export const features = [
   {
@@ -54,7 +54,7 @@ export const features = [
   {
     icon: "users",
     title: "Built for the whole team",
-    body: "Share a live view with your cofounder, accountant or board, with the right level of detail for each.",
+    body: "Share a live view with your co-founder, accountant or board, with the right level of detail for each.",
   },
   {
     icon: "export",
@@ -116,14 +116,14 @@ export const testimonials = [
   {
     quote:
       "We used to spend the first week of every month rebuilding a spreadsheet. Now I open Tallyrise with my coffee and the answer is already there.",
-    name: "Dana Whitfield",
-    role: "Cofounder, Quarrystone",
+    name: "Rhian Whitfield",
+    role: "Co-founder, Quarrystone",
   },
   {
     quote:
       "The scenario slider sold our board. We showed them three hiring plans in one meeting instead of three meetings.",
     name: "Marcus Ellery",
-    role: "CEO, Brightwick",
+    role: "Managing director, Brightwick",
   },
   {
     quote:
@@ -140,7 +140,7 @@ export const faq = [
   },
   {
     q: "Which tools do you connect to?",
-    a: "Major billing platforms, accounting software, most US and UK banks through a secure aggregator, and the popular CRMs. If yours isn't supported yet, tell us when you join.",
+    a: "Major billing platforms, accounting software, most UK banks through Open Banking, and the popular CRMs. If yours isn't supported yet, tell us when you join.",
   },
   {
     q: "Is my financial data safe?",
@@ -148,7 +148,7 @@ export const faq = [
   },
   {
     q: "How accurate is the forecast?",
-    a: "For beta teams with at least a year of history, the 90-day forecast has landed within 6 percent of actual revenue on average. Every number links to the data behind it, so you can check our work.",
+    a: "For beta teams with at least a year of history, the 90-day forecast has landed within 6% of actual revenue on average. Every number links to the data behind it, so you can check our work.",
   },
   {
     q: "Can I cancel any time?",
@@ -175,7 +175,7 @@ export const posts: Post[] = [
   {
     slug: "why-spreadsheet-forecasts-break",
     title: "Why spreadsheet forecasts break (and what to do instead)",
-    excerpt: "Most small-team forecasts fail for the same three reasons. None of them is bad math.",
+    excerpt: "Most small-team forecasts fail for the same three reasons. None of them is bad maths.",
     date: "2026-10-28",
     author: "Hana Brekke",
     readingTime: "5 min read",

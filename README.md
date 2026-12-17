@@ -37,7 +37,7 @@ pnpm preview    # serve out/ locally
 - **Site address:** set `NEXT_PUBLIC_SITE_URL` (or `url` in `site.ts`) so the sitemap, robots.txt and social previews use your domain.
 - **Logo:** `src/components/Logo.tsx` and `src/app/icon.svg`.
 - **Product mockup:** `src/components/ProductMock.tsx`. Swap it for a real screenshot (`<img>` with alt text) when you have one.
-- **Colors:** the palette (`forest`, `lime`, `mint`, `cream` and friends) is in the `@theme` block at the top of `src/app/globals.css`.
+- **Colours:** the palette (`forest`, `lime`, `mint`, `cream` and friends) is in the `@theme` block at the top of `src/app/globals.css`.
 - **Fonts:** Bricolage Grotesque, Geist and Geist Mono, loaded with `next/font` in `src/app/layout.tsx`.
 - **Legal links:** the Privacy and Terms links in the footer point nowhere yet; add your pages and update `footer` in `site.ts`.
 - **Social image:** `src/app/og.png/route.tsx` draws it from your headline at build time.

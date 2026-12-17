@@ -91,7 +91,7 @@ export default function Home() {
 
       {/* Pricing */}
       <section id="pricing" className="mx-auto max-w-6xl px-5 py-24 sm:px-8 sm:py-32">
-        <Heading eyebrow="Pricing" title="Free to start, $39 a month for teams" body="Start free. Upgrade when the forecast becomes part of how you run the business." />
+        <Heading eyebrow="Pricing" title="Free to start, £39 a month for teams" body="Start free. Upgrade when the forecast becomes part of how you run the business." />
         <div className="mt-12">
           <Pricing />
         </div>

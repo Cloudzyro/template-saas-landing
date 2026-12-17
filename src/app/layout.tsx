@@ -29,7 +29,7 @@ export const viewport: Viewport = { themeColor: "#fbfbf6" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en-US" className={`${bricolage.variable} ${geist.variable} ${geistMono.variable}`}>
+    <html lang="en-GB" className={`${bricolage.variable} ${geist.variable} ${geistMono.variable}`}>
       <body className="min-h-dvh overflow-x-clip">
         <Header />
         <main id="main">{children}</main>

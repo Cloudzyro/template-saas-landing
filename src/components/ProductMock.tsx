@@ -20,7 +20,7 @@ export function ProductMock() {
             <div className="flex flex-wrap items-end justify-between gap-2">
               <div>
                 <p className="text-[11px] text-slate">Forecast revenue, next 12 months</p>
-                <p className="font-display text-2xl font-medium text-ink tabular-nums">$1,284,600</p>
+                <p className="font-display text-2xl font-medium text-ink tabular-nums">£1,284,600</p>
               </div>
               <span className="text-[11px] font-medium text-forest-3 tabular-nums">+18.4% vs last year</span>
             </div>
@@ -51,7 +51,7 @@ export function ProductMock() {
               {[
                 ["Runway", "26 mo"],
                 ["Net retention", "112%"],
-                ["Cash in 90 days", "$318k"],
+                ["Cash in 90 days", "£318k"],
               ].map(([k, v]) => (
                 <div key={k} className="rounded-lg bg-cream p-2.5 ring-1 ring-line">
                   <p className="text-slate">{k}</p>

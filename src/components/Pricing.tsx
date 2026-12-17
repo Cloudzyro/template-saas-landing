@@ -39,7 +39,7 @@ export function Pricing() {
               </h3>
               <p className={`mt-2 text-sm ${plan.featured ? "text-white/70" : "text-slate"}`}>{plan.blurb}</p>
               <p className="mt-8 flex items-baseline gap-1">
-                <span className="font-display text-5xl font-medium tracking-tight tabular-nums">${price}</span>
+                <span className="font-display text-5xl font-medium tracking-tight tabular-nums">£{price}</span>
                 <span className={`text-sm ${plan.featured ? "text-white/70" : "text-slate"}`}>{price === 0 ? "forever" : yearly ? "per year" : "per month"}</span>
               </p>
               <ul className="mt-8 flex-1 space-y-3 text-sm">
@@ -60,7 +60,7 @@ export function Pricing() {
           );
         })}
       </ul>
-      <p className="mt-10 text-sm text-slate">Prices in US dollars, plus any sales tax. Free while we&apos;re in beta.</p>
+      <p className="mt-10 text-sm text-slate">Prices in pounds and include VAT. Free while we&apos;re in beta.</p>
     </div>
   );
 }
